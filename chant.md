@@ -1,3 +1,5 @@
+## Machine learning to recognise cadences in medieval liturgical chant (with Prof Emma Hornby, Dept of Music)
+
 This dissertation project is concerned with finding patterns which help us to understand medieval liturgical chant.  A chant consists of Latin text set to a single line of music, but, in the cases we are researching, the musical symbols (“neumes”) cannot be decoded in enough detail to allow us to sing the melodies.  However, the notation is very rich, and much can be learnt from the grammatical use of the neumes, and the way the larger neumes are built from smaller components.
 
 The question here is whether a machine can learn to identify the musical cadences in the chants, either from the musical notation alone, or, more likely, in conjunction with analysis of the Latin text.  We have a database of chants captured in a machine-readable form, currently containing approximately 620 chants, consisting of 62000 neumes.  Some of these have been analysed fully to identify cadences, resulting in a few hundred known cadences.  In time we expect the number of chants in our database to grow to ten thousand or more, making machine analysis very valuable.
