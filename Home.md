@@ -4,9 +4,8 @@ I generally supervise projects in machine learning and artificial intelligence. 
 * combining logical reasoning and machine learning; 
 * music-based projects. 
 
-In addition I can co-supervise projects in collaboration with other departments; a selection provided by colleagues is given below. 
-
-## Machine learning to recognise cadences in medieval liturgical chant (with Prof Emma Hornby, Dept of Music)
+In addition I can co-supervise projects in collaboration with other departments; here is a selection provided by colleagues: 
+* [Machine learning to recognise cadences in medieval liturgical chant (with Prof Emma Hornby, Dept of Music)](bla)
 
 This dissertation project is concerned with finding patterns which help us to understand medieval liturgical chant.  A chant consists of Latin text set to a single line of music, but, in the cases we are researching, the musical symbols (“neumes”) cannot be decoded in enough detail to allow us to sing the melodies.  However, the notation is very rich, and much can be learnt from the grammatical use of the neumes, and the way the larger neumes are built from smaller components.
 
